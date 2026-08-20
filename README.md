@@ -2,6 +2,8 @@
 
 # Disneco
 
+**Name:** Jose Alejandro Melo  
+
 > Compara, conversa y sigue tus pedidos.
 
 **Disneco** combina las palabras **distribuidores**, **negocios** y **comunicación**. Es una plataforma web que busca facilitar la relación comercial entre pequeños negocios y sus distribuidores mediante la comparación de ofertas, la comunicación directa y el seguimiento de pedidos.
